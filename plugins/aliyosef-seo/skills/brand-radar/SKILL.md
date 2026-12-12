@@ -3,7 +3,7 @@ name: brand-radar
 description: "رادار العلامة: كم مرة تذكر إجابات الذكاء الاصطناعي علامتك مقابل منافسيك، وما المصادر وراء ذلك، وكيف يتغير مع الوقت. Brand radar for seo.aliyosef.com: reads the tracked AI answers to measure how often the brand is mentioned and cited against competitors, by topic, engine and market, how that changes over time, which sources drive it, and what to do next. YouTube and Reddit sources are coming soon. Use for 'brand mentions in AI', 'share of voice in ChatGPT', 'is AI talking about us', or 'brand radar report'."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   author: "Ali Yosef"
   homepage: "https://aliyosef.com/en/seo-skills/brand-radar"
 ---
@@ -20,35 +20,36 @@ A regular read of the brand's presence in AI answers: mentions, citations and co
 
 **3. Default markets.** The platform serves ten markets: Syria, Jordan, Iraq, Lebanon, Saudi Arabia, the UAE, Qatar, Kuwait, Bahrain and Oman. If the user names no market, use **Saudi Arabia, Arabic** and say so in one line. If a tool returns no data for a smaller market (this happens often for Syria, Lebanon and Iraq), say so plainly. You may offer a nearby market as a stand-in (Jordan for the Levant, Saudi Arabia for the Gulf), but label every such figure "stand-in market". Never present it as the user's own market.
 
-**4. A hard budget in dollars.** Paid tools spend the subscriber's own balance, so money comes first:
+**4. A hard budget in dollars, inside the plan.** Paid tools draw on the subscriber's plan, so cost comes first:
 - Before the first paid call, list the paid calls you plan to make with their cost ceiling in US dollars. Use the server's own estimate when a tool provides one, otherwise the table below. Add them up.
-- Ask **once**: "This will spend up to $X.XX from your balance. Go ahead, or set a different cap?" Do not spend until the user agrees.
+- Before that question, read `whoami`: its `structuredContent.planAllowance` lists, per feature, the limit, the amount used and the amount remaining (monthly and daily) and the renewal date. Tell the user in one line what is left for the features this run touches, for example «بقي 140 من 200 فحص ترتيب هذا الشهر، تتجدد في 1 كانون الثاني». If a run would need more than is left, say so before asking and suggest a smaller run.
+- Ask **once**: "This run costs up to $X.XX. Go ahead, or set a different cap?" Do not spend until the user agrees.
 - The approved figure is a hard cap. Keep a running total. Before every paid call, check that it fits. If it would cross the cap, stop, deliver what you have, and ask whether to raise the cap. Never split a call to slip under it.
-- Free calls (project context, saved keywords, saved reports, crawl results, saved tracker results) need no approval.
+- Free calls (project context, saved keywords, saved reports, crawl results, saved tracker results) need no approval. Every call to the server still counts toward the plan's daily and monthly request limits, so read what is saved or cached before asking for anything new, and never repeat a call whose answer you already have in this conversation.
 - Before buying research, read the research log. Anything bought in the last 30 days on the same inputs is reused, not bought again. Say so.
 - Show costs in dollars ("up to $0.18"). When a tool returns its own estimate, quote its `costUsd`. Otherwise use the ceilings below and call them ceilings.
-- The balance is different: `whoami` reports it as `creditsRemaining`, in credits. Until the server reports the balance in dollars, never convert it or show it as dollars. Say «N credits left» if the user asks.
+- There is no dollar balance to show. The platform reports what is left as plan allowance (`planAllowance`), in each feature's own units. Quote those units as they come and never turn them into dollars. Dollars describe only the cost of one run (`costUsd` and the ceilings below).
 
-| Paid call | Ceiling per call (USD) | Server units, where known |
-| --- | --- | --- |
-| `get_serp_results`, per query (20 results); free if the same query is repeated within 12 hours | $0.01 | about 4 credits |
-| `research_keywords`, per seed | $0.15 | |
-| `get_keyword_metrics`, per batch (up to 700 keywords) | $0.10 | |
-| `get_ranked_keywords`, `get_domain_overview`, `find_serp_competitors` | $0.05 | |
-| `get_backlinks_overview` | $0.05 | |
-| `get_backlinks_profile`, per page of rows | $0.10 | about 30 credits |
-| `search_local_businesses`, `get_local_serp_results`, `get_business_*`, `get_google_business_questions` | $0.02 | |
-| `get_local_rank_grid`, per grid point (3x3 = 9 points) | $0.02 | |
-| `research_project_website` (reads the project's own site) | paid; say so and ask first | |
-| `research_ai_visibility_prompts`, per keyword | $0.10 | |
-| `explore_prompt`, per uncached answer | $0.02 | |
-| Rank tracker checks and schedules | `costUsd` from `estimate_rank_tracker_cost` (free) | |
-| AI answer tracker checks | `runNowCostUsd` from `estimate_ai_visibility_cost` (free) | |
-| `run_site_audit` without Lighthouse | free | |
+| Paid call | Ceiling per call (USD) |
+| --- | --- |
+| `get_serp_results`, per query (20 results); free if the same query is repeated within 12 hours | $0.01 |
+| `research_keywords`, per seed | $0.15 |
+| `get_keyword_metrics`, per batch (up to 700 keywords) | $0.10 |
+| `get_ranked_keywords`, `get_domain_overview`, `find_serp_competitors` | $0.05 |
+| `get_backlinks_overview` | $0.05 |
+| `get_backlinks_profile`, per page of rows | $0.10 |
+| `search_local_businesses`, `get_local_serp_results`, `get_business_*`, `get_google_business_questions` | $0.02 |
+| `get_local_rank_grid`, per grid point (3x3 = 9 points) | $0.02 |
+| `research_project_website` (reads the project's own site) | paid; say so and ask first |
+| `research_ai_visibility_prompts`, per keyword | $0.10 |
+| `explore_prompt`, per uncached answer | $0.02 |
+| Rank tracker checks and schedules | `costUsd` from `estimate_rank_tracker_cost` (free) |
+| AI answer tracker checks | `runNowCostUsd` from `estimate_ai_visibility_cost` (free) |
+| `run_site_audit` without Lighthouse | free |
 
-These are planning ceilings. The real charge is usually lower, and the balance page on seo.aliyosef.com shows the exact figure.
+These are planning ceilings. The real charge is usually lower. The plan page on seo.aliyosef.com shows what is used and what is left.
 
-**5. Google data stays private.** Never call a Search Console, Google Analytics or URL-inspection tool: any tool whose name contains `search_console`, `google_analytics` or `inspect_url`, even if it appears in your tool list. The server refuses these calls on purpose, so the user's Google figures never pass through an AI model. Do not ask the user to paste those figures or upload Search Console or Analytics exports either. If they paste them anyway, do not analyse them. When the user wants clicks, impressions, queries, sessions or conversions, send them to the **Search Console** and **Google Analytics** pages of their project on seo.aliyosef.com, which show those figures directly. You may still say whether Google is connected when `get_project_context` reports it.
+**5. Google data stays private.** Never call a Search Console, Google Analytics or URL-inspection tool: any tool whose name contains `search_console`, `google_analytics` or `inspect_url`, even if it appears in your tool list. The same goes for `get_search_opportunities` and `get_suggested_keywords`: they are built on Google data and the server refuses them. The server refuses these calls on purpose, so the user's Google figures never pass through an AI model. Do not ask the user to paste those figures or upload Search Console or Analytics exports either. If they paste them anyway, do not analyse them. When the user wants clicks, impressions, queries, sessions or conversions, send them to the **Search Console** and **Google Analytics** pages of their project on seo.aliyosef.com, which show those figures directly. You may still say whether Google is connected when `get_project_context` reports it.
 
 **6. Plain questions.** Ask questions as ordinary chat text, a few at a time, with numbered options when that helps. Do not rely on any client-specific question widget or tool.
 
@@ -65,8 +66,9 @@ These are planning ceilings. The real charge is usually lower, and the balance p
 | AI answers tracked on the platform (ChatGPT and the other engines the tracker uses) | available |
 | Pages and domains those answers cite | available |
 | Trends between comparable runs | available |
-| Brand aliases (for example «علي يوسف» and "Ali Yosef") | set on the radar's names page in the app. The skill reads only the tracker's own brand name |
-| Tone of mentions (positive, neutral, negative) | shown on the radar page in the app. The skill quotes answers but does not score tone |
+| Brand aliases (for example «علي يوسف» and "Ali Yosef") | available: read with `get_brand_radar`, change with `set_brand_radar_aliases` after asking |
+| Tone of mentions (positive, neutral, negative) and intent | available through `get_brand_radar`, scored by the platform's own rules |
+| Share of voice against competitors | available through `get_brand_radar` |
 | YouTube mentions | **coming soon**, not yet available |
 | Reddit mentions | **coming soon**, not yet available |
 
@@ -74,6 +76,8 @@ When the user asks about YouTube or Reddit, say plainly that these sources are c
 
 ## Tools (all free unless noted)
 
+- `get_brand_radar`: the radar's summary for the project: brand aliases, tone of mentions, intent, and share of voice against competitors. Read it first.
+- `set_brand_radar_aliases`: replace the brand's alias list (Arabic and English spellings, short names). Free, and it starts no run, but it changes saved settings: show the new list and ask before writing.
 - `get_ai_visibility_tracker`: prompts, topics, engines, market, language, the brand row (`own: true`), competitors and recent runs.
 - `get_ai_visibility_results`: per-answer rows: brand mentioned, own site cited, competitors named. Pass `limit: 50` and follow `nextCursor`. For a manual run, pass its `runId`.
 - `get_ai_visibility_sources`: cited URLs and domains for a run.
@@ -84,15 +88,16 @@ When the user asks about YouTube or Reddit, say plainly that these sources are c
 
 ## Workflow
 
-1. **Context and tracker.** Read `get_project_context` and `get_ai_visibility_tracker`.
+1. **Context, radar and tracker.** Read `get_project_context`, `get_brand_radar` and `get_ai_visibility_tracker`.
    - **No tracker:** this skill has nothing to read yet. Offer the first-run path of `ai-visibility-audit`, or set up 10 to 20 prompts here: in the market's language, neutral (no brand name), across two or three topics, with the monthly cost from `estimate_ai_visibility_cost` shown first.
-   - **Brand name:** if answers would write the brand differently from the tracker's brand row (Arabic versus English spelling, a short name), tell the user that those mentions are missed in these counts, and point them to the radar's names page in the app to add aliases.
+   - **Brand name:** compare the aliases from `get_brand_radar` with the ways answers actually write the brand (Arabic versus English spelling, a short name). If some are missing, propose the full list, and after a yes save it with `set_brand_radar_aliases`. Say that earlier counts did not include the new names.
    - **Market:** if the tracker's market or language does not match where the business sells (for example United States / English for a Saudi business), flag it and offer to correct it, with the cost.
 2. **Pick the window.** By default compare the latest completed run with the one about four weeks earlier. Use the trend tool for the comparison.
 3. **Measure, over answered collections only:**
    - **Mention rate:** answers that name the brand ÷ answered collections.
    - **Citation rate:** answers that cite the brand's own site ÷ answered collections.
-   - **Share of mentions:** of all brand mentions across the brand and its saved competitors in those answers, the brand's share. Name it "share of mentions within the tracked prompts", not market share. Without saved competitors, say "add competitors to compare".
+   - **Share of voice:** take it from `get_brand_radar`. Name it "share of voice within the tracked prompts", not market share. Without saved competitors, say "add competitors to compare".
+   - **Tone and intent:** quote the split from `get_brand_radar` as the platform reports it.
    - The same figures per topic and per engine. Branded prompts (those naming the brand) are reported apart, because they measure reputation, not discovery.
    - Failed or empty collections are counted separately, never as absences.
 4. **Who appears instead.** The competitors most often named where the brand is not, per topic.
@@ -106,7 +111,7 @@ Deliver through `seo-report` with `skill: "brand-radar"`. Title: "Brand radar: <
 
 1. **Verdict**: mention rate with its denominator, the direction since the last comparable run, and the rival named most instead.
 2. **The moves**: one to three next steps, each with the evidence behind it.
-3. **Headline blocks**: mention rate, citation rate, share of mentions, answered collections, each with its change when the trend is comparable.
+3. **Headline blocks**: mention rate, citation rate, share of voice, tone, answered collections, each with its change when the trend is comparable.
 4. **By topic and engine**: Topic | Engine | Answers | Mentioned | Cited | Top rival.
 5. **Rivals**: Brand | Answers naming it | Share of mentions | Change.
 6. **Sources behind the answers**: Domain | Type | Answers citing it | Lists you? The domains the moves act on are `pick` rows.
@@ -119,7 +124,7 @@ Deliver through `seo-report` with `skill: "brand-radar"`. Title: "Brand radar: <
 - Never estimate traffic, revenue or "how many people saw it" from mentions.
 - Never compute a trend by hand from two separate reads. Use the trend tool, and only when it reports `comparable`.
 - Fewer than about ten answered neutral prompts per topic gives fragile rates. Say so.
-- Do not score tone yourself. The radar page in the app shows tone from its own rules.
+- Do not score tone or intent yourself. Use the figures `get_brand_radar` returns.
 - Do not report Google Analytics visits from AI assistants, even though the platform shows them. They are on the radar page in the app and never pass through you.
 
 Docs: https://aliyosef.com/ar/seo-skills/brand-radar · https://aliyosef.com/en/seo-skills/brand-radar

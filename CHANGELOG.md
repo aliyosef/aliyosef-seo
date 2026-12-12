@@ -1,5 +1,15 @@
 # Changelog · سجل التغييرات
 
+## 1.1.0 · 12 Dec 2026 · 12 كانون الأول 2026
+
+- Plan allowance instead of a balance: before a paid run, skills read `planAllowance` from `whoami` and say what the plan has left (limit, used, remaining, renewal date). The dollar cost of each run still comes from `costUsd` and the cost ceilings. No skill expects a dollar balance any more.
+- Every call to the server now counts toward the plan's limits, so skills read saved and cached data first and never repeat a call they already have the answer to.
+- rank-tracking: keyword picker starts from `get_rank_keyword_suggestions` (crawl and saved keywords only, no Google data); schedule and archive with `set_rank_tracker_schedule` and `set_rank_tracker_archived`, with a fallback to the tracker page when those tools are not available yet.
+- brand-radar: reads aliases, tone, intent and share of voice from `get_brand_radar`, and saves brand aliases with `set_brand_radar_aliases` after asking.
+- `get_search_opportunities` and `get_suggested_keywords` are no longer used anywhere: they carry Google data and the server blocks them.
+
+حدود الباقة بدل الرصيد، وكل طلب يُحتسب من الباقة فتقرأ المهارات المحفوظ أولاً، وأدوات جديدة لتتبع الترتيب ورادار العلامة، وإيقاف أداتين تحملان بيانات Google.
+
 ## 1.0.0 · 12 Dec 2026 · 12 كانون الأول 2026
 
 First release.

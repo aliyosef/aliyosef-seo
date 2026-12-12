@@ -53,7 +53,7 @@
 > «ليش مطعمي ما بيطلع على الخريطة بحي النرجس؟»
 
 **`rank-tracking` · تتبع الترتيب** (لكل فحص)
-يختار كلمات من زحف موقعك ومن قائمتك، ويعرض تكلفة الفحص والجدولة بالدولار قبل التشغيل، ثم يشرح ما تغيّر.
+يقترح كلمات من زحف موقعك وكلماتك المحفوظة (دون بيانات Google)، ويعرض تكلفة الفحص والجدولة بالدولار وما تبقى في باقتك قبل التشغيل، ثم يشرح ما تغيّر.
 > «تابع ترتيب موقعي أسبوعياً على أهم 30 كلمة»
 
 **`backlink-profile` · ملف الروابط الخلفية** (مدفوعة)
@@ -73,7 +73,7 @@
 > «ليش ChatGPT بيرشّح منافسيني وما بيذكرني؟»
 
 **`brand-radar` · رادار العلامة** (القراءة مجانية)
-يقيس كم مرة تذكر إجابات الذكاء الاصطناعي علامتك مقابل المنافسين، حسب الموضوع والمحرك، وكيف يتغير ذلك مع الوقت. يوتيوب وريديت قريباً.
+يقيس كم مرة تذكر إجابات الذكاء الاصطناعي علامتك مقابل المنافسين، حسب الموضوع والمحرك، مع حصة الظهور ونبرة الذكر، وكيف يتغير ذلك مع الوقت. يقترح أسماء علامتك البديلة ويحفظها بعد موافقتك. يوتيوب وريديت قريباً.
 > «أعطيني تقرير رادار العلامة لهالشهر»
 
 **`seo-report` · التقرير** (مجانية)
@@ -143,7 +143,7 @@ claude mcp add --transport http --scope user aliyosef-seo https://seo.aliyosef.c
 codex mcp add aliyosef-seo --url https://seo.aliyosef.com/mcp --bearer-token-env-var ALIYOSEF_SEO_API_KEY
 ```
 
-أي عميل آخر يقبل ترويسات HTTP يرسل `Authorization: Bearer YOUR_API_KEY`. المفتاح يتصرف باسمك ويصرف من رصيدك: لا تشاركه ولا تضعه في مستودع أو ملف عام.
+أي عميل آخر يقبل ترويسات HTTP يرسل `Authorization: Bearer YOUR_API_KEY`. المفتاح يتصرف باسمك ويُحتسب من باقتك: لا تشاركه ولا تضعه في مستودع أو ملف عام.
 
 ### أول فحص مجاني
 
@@ -153,12 +153,13 @@ codex mcp add aliyosef-seo --url https://seo.aliyosef.com/mcp --bearer-token-env
 
 (أو بالإنجليزية: "check my connection and list my projects"). لا يكلّف شيئاً. إذا ظهرت مشاريعك فأنت جاهز. جرّب بعدها: «افحص موقعي وقل لي أول شي لازم أصلحه».
 
-### التكلفة بالدولار والسقف
+### التكلفة بالدولار والسقف وحدود الباقة
 
-- البحث المدفوع يُخصم من **رصيدك أنت** في المنصة. القراءة من مشروعك والتقارير المحفوظة والزحف العادي مجانية.
-- قبل أي خطوة مدفوعة يعرض المساعد التكلفة **بالدولار** ويسألك مرة واحدة: «سيصرف هذا حتى X$ من رصيدك. أكمل، أم تريد سقفاً آخر؟»
+- البحث المدفوع يُحتسب من **باقتك** في المنصة. القراءة من مشروعك والتقارير المحفوظة والزحف العادي لا تكلف دولارات.
+- **كل طلب إلى الخادم يُحتسب من حدود باقتك** اليومية والشهرية، حتى الطلبات المجانية. لذلك تقرأ المهارات المحفوظ والمخزّن أولاً، ولا تكرر طلباً تعرف جوابه.
+- قبل أي خطوة مدفوعة يخبرك المساعد بما تبقى في باقتك للميزة المعنية (الحد والمستخدم والمتبقي وموعد التجديد)، ثم يعرض تكلفة هذه العملية **بالدولار** ويسألك مرة واحدة: «تكلف هذه العملية حتى X$. أكمل، أم تريد سقفاً آخر؟»
 - المبلغ الذي توافق عليه **سقف صارم**: إذا كانت الخطوة التالية ستتجاوزه يتوقف المساعد ويسلّمك ما وصل إليه ويسألك.
-- حين تعطي الأداة تقديرها الخاص (مثل فحوص تتبع الترتيب) يُعرض الرقم كما هو، وإلا يُعرض «حداً أعلى» تقديرياً. الرقم الدقيق في صفحة الرصيد بالمنصة.
+- حين تعطي الأداة تقديرها الخاص (مثل فحوص تتبع الترتيب) يُعرض الرقم كما هو، وإلا يُعرض «حداً أعلى» تقديرياً. ما استُخدم وما تبقى تجده في صفحة الباقة بالمنصة.
 - البحث الذي اشتريته خلال آخر 30 يوماً يُعاد استخدامه بدل شرائه مرة أخرى.
 
 أمثلة تقريبية: تدقيق موقع بين 0.20 و0.60$، وبحث كلمات من 3 مواضيع حتى 0.65$ تقريباً، وخريطة ترتيب محلية 3×3 حتى 0.18$ لكل كلمة.
@@ -193,7 +194,7 @@ codex mcp add aliyosef-seo --url https://seo.aliyosef.com/mcp --bearer-token-env
 
 **لا تظهر مشاريعي.** تأكد أنك سجّلت الدخول بالحساب نفسه الذي أنشأت به المشاريع. الاتصال مرتبط بالحساب الذي اخترته وقت الموافقة.
 
-**ظهرت رسالة رصيد غير كافٍ.** اشحن رصيدك من المنصة. لا شيء محفوظ يُحذف، والفحوص المجدولة تتوقف حتى يتوفر الرصيد.
+**ظهرت رسالة أن حد الباقة انتهى.** انتظر تجدد الحد اليومي أو الشهري (الموعد يظهر في صفحة الباقة)، أو رقِّ باقتك من المنصة. لا شيء محفوظ يُحذف، والفحوص المجدولة تتوقف حتى يتجدد الحد.
 
 **لماذا لا يعطيني المساعد أرقام Search Console؟** عمداً، حفاظاً على خصوصيتك. افتح صفحة Search Console في مشروعك.
 
@@ -201,7 +202,7 @@ codex mcp add aliyosef-seo --url https://seo.aliyosef.com/mcp --bearer-token-env
 
 **هل البيانات دقيقة؟** أحجام البحث والزيارات تقديرية، والمراكز لحظة الفحص. التقارير تذكر مصدر كل رقم وتاريخه، وما لم يُتحقق منه.
 
-**هل المهارات مجانية؟** نعم. المهارات نفسها مجانية ومفتوحة المصدر، والمدفوع هو بعض عمليات جلب البيانات من رصيدك في المنصة.
+**هل المهارات مجانية؟** نعم. المهارات نفسها مجانية ومفتوحة المصدر، والمدفوع هو بعض عمليات جلب البيانات ضمن باقتك في المنصة.
 
 ### الترخيص
 
@@ -258,7 +259,7 @@ Compares your Google Maps profile with nearby rivals and maps your Maps ranking 
 > "Why doesn't my restaurant show up on the map in Al Narjis?"
 
 **`rank-tracking`** (per check)
-Picks keywords from your crawl and your own list, shows the dollar cost of each check and schedule before anything runs, then explains what moved.
+Suggests keywords from your crawl and saved keywords (no Google data), shows the dollar cost of each check and schedule and what your plan has left before anything runs, then explains what moved.
 > "Track my rankings weekly for my top 30 keywords."
 
 **`backlink-profile`** (paid)
@@ -278,7 +279,7 @@ Explains why AI assistants name your competitors instead of you, and proposes on
 > "Why does ChatGPT recommend my competitors and not me?"
 
 **`brand-radar`** (reading is free)
-Measures how often AI answers mention your brand against competitors, by topic and engine, and how that changes over time. YouTube and Reddit are coming soon.
+Measures how often AI answers mention your brand against competitors, by topic and engine, with share of voice and tone, and how that changes over time. It suggests your brand's other spellings and saves them once you agree. YouTube and Reddit are coming soon.
 > "Give me this month's brand radar report."
 
 **`seo-report`** (free)
@@ -348,7 +349,7 @@ claude mcp add --transport http --scope user aliyosef-seo https://seo.aliyosef.c
 codex mcp add aliyosef-seo --url https://seo.aliyosef.com/mcp --bearer-token-env-var ALIYOSEF_SEO_API_KEY
 ```
 
-Any other client that accepts HTTP headers can send `Authorization: Bearer YOUR_API_KEY`. The key acts as you and spends your balance: never share it or put it in a repository or public file.
+Any other client that accepts HTTP headers can send `Authorization: Bearer YOUR_API_KEY`. The key acts as you and counts against your plan: never share it or put it in a repository or public file.
 
 ### Your first free check
 
@@ -358,12 +359,13 @@ Ask your assistant:
 
 It costs nothing. If your projects show up, you're ready. Next, try: "Audit my site and tell me the first thing to fix."
 
-### Costs in dollars, and the cap
+### Costs in dollars, the cap, and plan limits
 
-- Paid lookups spend **your own balance** on the platform. Reading your project, saved reports and a normal crawl are free.
-- Before any paid step the assistant shows the cost **in dollars** and asks once: "This will spend up to $X from your balance. Go ahead, or set a different cap?"
+- Paid lookups draw on **your plan** on the platform. Reading your project, saved reports and a normal crawl cost no dollars.
+- **Every request to the server counts toward your plan's daily and monthly limits**, free ones included. So the skills read saved and cached data first and never repeat a request whose answer they already have.
+- Before any paid step the assistant tells you what your plan has left for that feature (limit, used, remaining and renewal date), then shows the cost of this run **in dollars** and asks once: "This run costs up to $X. Go ahead, or set a different cap?"
 - The amount you approve is a **hard cap**. If the next step would cross it, the assistant stops, hands you what it has, and asks.
-- When a tool returns its own estimate (rank tracking checks, for example), that figure is shown as is. Otherwise you see a labelled upper bound. The exact charge is on the balance page in the platform.
+- When a tool returns its own estimate (rank tracking checks, for example), that figure is shown as is. Otherwise you see a labelled upper bound. What is used and what is left are on the plan page in the platform.
 - Research you bought in the last 30 days is reused instead of bought again.
 
 Rough examples: a site audit costs $0.20 to $0.60, keyword research from 3 topics up to about $0.65, and a 3x3 local rank grid up to $0.18 per keyword.
@@ -398,7 +400,7 @@ In Claude Code you can turn on automatic updates under `/plugin` → Marketplace
 
 **My projects don't show up.** Make sure you signed in with the same account that owns the projects. The connection is tied to the account you chose when approving.
 
-**I got a "not enough balance" message.** Top up on the platform. Nothing saved is deleted, and scheduled checks pause until there is balance again.
+**I got a "plan limit reached" message.** Wait for the daily or monthly limit to renew (the date is on the plan page), or upgrade your plan on the platform. Nothing saved is deleted, and scheduled checks pause until the limit renews.
 
 **Why won't the assistant give me Search Console numbers?** On purpose, for your privacy. Open the Search Console page in your project.
 
@@ -406,7 +408,7 @@ In Claude Code you can turn on automatic updates under `/plugin` → Marketplace
 
 **How accurate is the data?** Search volumes and traffic are estimates, and positions are a snapshot at check time. Reports state each figure's source and date, and what was not verified.
 
-**Are the skills free?** Yes. The skills themselves are free and open source; what costs money is some data lookups, paid from your balance on the platform.
+**Are the skills free?** Yes. The skills themselves are free and open source; what costs money is some data lookups, drawn from your plan on the platform.
 
 ### Licence
 
