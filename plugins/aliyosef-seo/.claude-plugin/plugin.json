@@ -1,0 +1,27 @@
+{
+  "displayName": "Ali Yosef SEO",
+  "name": "aliyosef-seo",
+  "version": "1.0.0",
+  "description": "Arabic-first SEO skills for seo.aliyosef.com: site audits, Arabic keyword research, competitors, local SEO, rank tracking, backlinks, AI visibility and brand radar, with dollar costs shown first. مهارات سيو عربية أولاً لمنصة علي يوسف.",
+  "author": {
+    "name": "Ali Yosef",
+    "url": "https://aliyosef.com"
+  },
+  "homepage": "https://aliyosef.com",
+  "repository": "https://github.com/aliyosef/aliyosef-seo",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "arabic-seo",
+    "keyword-research",
+    "site-audit",
+    "local-seo",
+    "rank-tracking",
+    "backlinks",
+    "ai-visibility",
+    "brand-radar",
+    "saudi-arabia",
+    "gcc",
+    "levant"
+  ]
+}

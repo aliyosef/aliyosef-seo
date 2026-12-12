@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aliyosef-seo": {
+      "type": "http",
+      "url": "https://seo.aliyosef.com/mcp"
+    }
+  }
+}
