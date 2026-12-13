@@ -1,9 +1,9 @@
 ---
 name: rank-tracking
-description: "تتبع ترتيب كلماتك في Google أسبوعياً: اختيار الكلمات من زحف موقعك ومن قائمتك، وعرض التكلفة بالدولار قبل أي فحص، وقراءة التغيّرات. Sets up and reads rank trackers on seo.aliyosef.com: picks keywords from the site's own crawl, its saved and ranking keywords and the user's list, shows the dollar cost before any check or schedule, and explains what moved and why it matters. Use for 'track my rankings', 'weekly positions', 'did my rankings drop', or 'what changed this week'."
+description: "تتبع ترتيب كلماتك في Google أسبوعياً: اختيار الكلمات من زحف موقعك ومن قائمتك، وعرض التكلفة بالدولار قبل أي فحص، وقراءة التغيّرات. Sets up and reads rank trackers on the rankevon. platform: picks keywords from the site's own crawl, its saved and ranking keywords and the user's list, shows the dollar cost before any check or schedule, and explains what moved and why it matters. Use for 'track my rankings', 'weekly positions', 'did my rankings drop', or 'what changed this week'."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   author: "Ali Yosef"
   homepage: "https://aliyosef.com/en/seo-skills/rank-tracking"
 ---

@@ -1,9 +1,9 @@
 ---
 name: brand-radar
-description: "رادار العلامة: كم مرة تذكر إجابات الذكاء الاصطناعي علامتك مقابل منافسيك، وما المصادر وراء ذلك، وكيف يتغير مع الوقت. Brand radar for seo.aliyosef.com: reads the tracked AI answers to measure how often the brand is mentioned and cited against competitors, by topic, engine and market, how that changes over time, which sources drive it, and what to do next. YouTube and Reddit sources are coming soon. Use for 'brand mentions in AI', 'share of voice in ChatGPT', 'is AI talking about us', or 'brand radar report'."
+description: "رادار العلامة: كم مرة تذكر إجابات الذكاء الاصطناعي علامتك مقابل منافسيك، وما المصادر وراء ذلك، وكيف يتغير مع الوقت. Brand radar for the rankevon. platform: reads the tracked AI answers to measure how often the brand is mentioned and cited against competitors, by topic, engine and market, how that changes over time, which sources drive it, and what to do next. YouTube and Reddit sources are coming soon. Use for 'brand mentions in AI', 'share of voice in ChatGPT', 'is AI talking about us', or 'brand radar report'."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   author: "Ali Yosef"
   homepage: "https://aliyosef.com/en/seo-skills/brand-radar"
 ---

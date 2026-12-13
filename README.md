@@ -1,6 +1,8 @@
-# Ali Yosef SEO skills · مهارات علي يوسف للسيو
+# rankevon. skills · مهارات rankevon.
 
-**[العربية](#العربية) · [English](#english)** · Version 1.0.0 · [aliyosef.com/ar/seo-skills](https://aliyosef.com/ar/seo-skills) · [aliyosef.com/en/seo-skills](https://aliyosef.com/en/seo-skills)
+**Beyond SEO. Beyond Search.**
+
+**[العربية](#العربية) · [English](#english)** · Version 1.2.0 · [aliyosef.com/ar/seo-skills](https://aliyosef.com/ar/seo-skills) · [aliyosef.com/en/seo-skills](https://aliyosef.com/en/seo-skills)
 
 ---
 
@@ -10,7 +12,7 @@
 
 ### ما هذه الحزمة؟
 
-حزمة من 15 مهارة تجعل مساعد الذكاء الاصطناعي (Claude، Codex، Cursor وغيرها) يعمل على مشاريعك في **[منصة علي يوسف للسيو](https://seo.aliyosef.com)** ببيانات حقيقية بدلاً من نصائح عامة. المساعد يقرأ ملف مشروعك ويبحث ويقارن، ثم يحفظ النتيجة تقريراً مرتباً في صفحة التقارير داخل المشروع.
+حزمة من 15 مهارة تجعل مساعد الذكاء الاصطناعي (Claude، Codex، Cursor وغيرها) يعمل على مشاريعك على **[منصة <bdi dir="ltr">rankevon.</bdi>](https://seo.aliyosef.com)** ببيانات حقيقية بدلاً من نصائح عامة. المساعد يقرأ ملف مشروعك ويبحث ويقارن، ثم يحفظ النتيجة تقريراً مرتباً في صفحة التقارير داخل المشروع.
 
 ما يميّزها:
 - **عربية أولاً:** تفهم اللهجات الشامية والخليجية والعراقية والمصرية وأشكال الكتابة المختلفة (أفضل/افضل، شركة/شركه)، وتكتب التقارير بلغتك ومن اليمين إلى اليسار.
@@ -216,7 +218,7 @@ MIT، حقوق النشر © 2026 علي يوسف. راجع ملف [LICENSE](LIC
 
 ### What is this?
 
-A pack of 15 skills that lets your AI assistant (Claude, Codex, Cursor and others) work on your projects in **[the Ali Yosef SEO platform](https://seo.aliyosef.com)** with real data instead of generic advice. The assistant reads your project's saved context, researches and compares, then saves the result as a clean report on the project's Reports page.
+A pack of 15 skills that lets your AI assistant (Claude, Codex, Cursor and others) work on your projects on **[the rankevon. platform](https://seo.aliyosef.com)** with real data instead of generic advice. The assistant reads your project's saved context, researches and compares, then saves the result as a clean report on the project's Reports page.
 
 What sets it apart:
 - **Arabic first.** It understands Levantine, Gulf, Iraqi and Egyptian wording and the common spelling variants (أفضل/افضل, شركة/شركه). Reports come in your language, right to left when Arabic.

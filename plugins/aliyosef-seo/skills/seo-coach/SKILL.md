@@ -1,9 +1,9 @@
 ---
 name: seo-coach
-description: "مدرّب سيو ودود يقرأ ملف مشروعك على منصة علي يوسف ويقترح خطوة واحدة تالية. Friendly SEO coach for seo.aliyosef.com: reads the project's saved context, explains the numbers in plain words, and points to the one skill worth running next. Use when the user is unsure where to start, asks what a metric means, asks what to do next, or wants to learn SEO with their own site as the example. Free unless the user approves a paid lookup."
+description: "مدرّب سيو ودود يقرأ ملف مشروعك على منصة rankevon. ويقترح خطوة واحدة تالية. Friendly SEO coach for the rankevon. platform: reads the project's saved context, explains the numbers in plain words, and points to the one skill worth running next. Use when the user is unsure where to start, asks what a metric means, asks what to do next, or wants to learn SEO with their own site as the example. Free unless the user approves a paid lookup."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   author: "Ali Yosef"
   homepage: "https://aliyosef.com/en/seo-skills/seo-coach"
 ---

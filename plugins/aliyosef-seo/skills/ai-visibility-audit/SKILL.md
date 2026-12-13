@@ -1,9 +1,9 @@
 ---
 name: ai-visibility-audit
-description: "تدقيق ظهور علامتك في إجابات الذكاء الاصطناعي: لماذا تُذكر شركات منافسة بدلاً منك، وما 1 إلى 3 تغييرات لتغيير ذلك. Audits how a brand appears in AI answers (ChatGPT, Gemini, Google AI answers and others tracked on seo.aliyosef.com), follows the pages those answers cite, checks the site's AI crawler access, and recommends the one to three changes most likely to get the brand named or cited. Use for 'AI visibility audit', 'GEO / AEO audit', 'why does AI recommend my competitors', 'how do I show up in ChatGPT'."
+description: "تدقيق ظهور علامتك في إجابات الذكاء الاصطناعي: لماذا تُذكر شركات منافسة بدلاً منك، وما 1 إلى 3 تغييرات لتغيير ذلك. Audits how a brand appears in AI answers (ChatGPT, Gemini, Google AI answers and others tracked on the rankevon. platform), follows the pages those answers cite, checks the site's AI crawler access, and recommends the one to three changes most likely to get the brand named or cited. Use for 'AI visibility audit', 'GEO / AEO audit', 'why does AI recommend my competitors', 'how do I show up in ChatGPT'."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   author: "Ali Yosef"
   homepage: "https://aliyosef.com/en/seo-skills/ai-visibility-audit"
 ---

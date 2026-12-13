@@ -1,9 +1,9 @@
 ---
 name: keyword-research
-description: "أبحاث كلمات مفتاحية عربية وإنجليزية مع اللهجات (شامي، خليجي، مصري) وتجميعها حسب الصفحة. Finds keyword opportunities from seed topics for Arabic and English markets on seo.aliyosef.com, covering spelling and dialect variants, volume, difficulty, intent and live search results, then groups them by the page that should target them. Use for 'find keywords', 'what do people search for', 'what pages should I write', or when planning content for Saudi, Gulf or Levant markets."
+description: "أبحاث كلمات مفتاحية عربية وإنجليزية مع اللهجات (شامي، خليجي، مصري) وتجميعها حسب الصفحة. Finds keyword opportunities from seed topics for Arabic and English markets on the rankevon. platform, covering spelling and dialect variants, volume, difficulty, intent and live search results, then groups them by the page that should target them. Use for 'find keywords', 'what do people search for', 'what pages should I write', or when planning content for Saudi, Gulf or Levant markets."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   author: "Ali Yosef"
   homepage: "https://aliyosef.com/en/seo-skills/keyword-research"
 ---

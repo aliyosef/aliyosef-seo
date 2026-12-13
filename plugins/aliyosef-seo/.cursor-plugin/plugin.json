@@ -1,7 +1,7 @@
 {
   "name": "aliyosef-seo",
-  "version": "1.1.0",
-  "description": "Arabic-first SEO skills for seo.aliyosef.com: site audits, Arabic keyword research, competitors, local SEO, rank tracking, backlinks, AI visibility and brand radar, with dollar costs shown first. مهارات سيو عربية أولاً لمنصة علي يوسف.",
+  "version": "1.2.0",
+  "description": "rankevon. Beyond SEO. Beyond Search. Arabic-first SEO skills for the rankevon. platform: site audits, Arabic keyword research, competitors, local SEO, rank tracking, backlinks, AI visibility and brand radar, with dollar costs shown first. مهارات سيو عربية أولاً لمنصة rankevon.",
   "author": {
     "name": "Ali Yosef",
     "url": "https://aliyosef.com"
@@ -23,7 +23,7 @@
     "gcc",
     "levant"
   ],
-  "displayName": "Ali Yosef SEO",
+  "displayName": "rankevon.",
   "skills": "skills",
   "mcpServers": ".mcp.json"
 }

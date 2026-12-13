@@ -1,9 +1,9 @@
 ---
 name: seo-audit
-description: "فحص سيو للموقع يحدد 1 إلى 3 تغييرات تجلب زيارات تتحول لعملاء، مع تقرير عربي من اليمين لليسار. Audits a website on seo.aliyosef.com: crawls it for free, checks real search results, and delivers a short report on the one to three changes most likely to bring more useful organic visitors, plus a table of everything else checked. Use for 'audit my site', 'what should I fix first', 'why am I not on Google', or any request for an SEO review of a domain."
+description: "فحص سيو للموقع يحدد 1 إلى 3 تغييرات تجلب زيارات تتحول لعملاء، مع تقرير عربي من اليمين لليسار. Audits a website on the rankevon. platform: crawls it for free, checks real search results, and delivers a short report on the one to three changes most likely to bring more useful organic visitors, plus a table of everything else checked. Use for 'audit my site', 'what should I fix first', 'why am I not on Google', or any request for an SEO review of a domain."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   author: "Ali Yosef"
   homepage: "https://aliyosef.com/en/seo-skills/seo-audit"
 ---

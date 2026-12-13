@@ -1,9 +1,9 @@
 ---
 name: competitive-landscape
-description: "خريطة السوق في البحث: من يتصدر، بأي نوع محتوى، وأين الفرص المتاحة في السعودية والخليج والشام. Maps who wins search in a market on seo.aliyosef.com: the leading domains by type, the content and link patterns behind their wins, and the openings a newcomer can take. Use for 'who are my competitors on Google', 'who dominates this market', 'where are the gaps', or before choosing what to build."
+description: "خريطة السوق في البحث: من يتصدر، بأي نوع محتوى، وأين الفرص المتاحة في السعودية والخليج والشام. Maps who wins search in a market on the rankevon. platform: the leading domains by type, the content and link patterns behind their wins, and the openings a newcomer can take. Use for 'who are my competitors on Google', 'who dominates this market', 'where are the gaps', or before choosing what to build."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   author: "Ali Yosef"
   homepage: "https://aliyosef.com/en/seo-skills/competitive-landscape"
 ---

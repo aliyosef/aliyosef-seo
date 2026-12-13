@@ -1,9 +1,9 @@
 ---
 name: local-seo
-description: "سيو محلي: ملف النشاط على خرائط Google مقابل المنافسين القريبين، وخريطة ترتيب حول موقعك بالكيلومتر. Local SEO on seo.aliyosef.com: compares a Google Business Profile with nearby rivals (categories, reviews, hours, photos, claim status, website link) and maps Google Maps rankings on a grid around the storefront. Use for shops, clinics, restaurants, offices and service areas: 'why am I not on Google Maps', 'local pack', 'near me', 'Maps ranking'."
+description: "سيو محلي: ملف النشاط على خرائط Google مقابل المنافسين القريبين، وخريطة ترتيب حول موقعك بالكيلومتر. Local SEO on the rankevon. platform: compares a Google Business Profile with nearby rivals (categories, reviews, hours, photos, claim status, website link) and maps Google Maps rankings on a grid around the storefront. Use for shops, clinics, restaurants, offices and service areas: 'why am I not on Google Maps', 'local pack', 'near me', 'Maps ranking'."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   author: "Ali Yosef"
   homepage: "https://aliyosef.com/en/seo-skills/local-seo"
 ---

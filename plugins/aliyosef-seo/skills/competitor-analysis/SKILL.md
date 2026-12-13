@@ -1,9 +1,9 @@
 ---
 name: competitor-analysis
-description: "تحليل منافس واحد بعمق: كلماته، صفحاته الرابحة، روابطه، ونقاط ضعفه التي يمكنك التفوق عليها. Studies one competitor on seo.aliyosef.com: its organic footprint, ranking keywords, content themes, backlinks and weak spots, and turns that into pages the user can win. Use for 'analyse competitor.com', 'what does X rank for that I don't', 'why does X beat me', or 'how do I overtake X'."
+description: "تحليل منافس واحد بعمق: كلماته، صفحاته الرابحة، روابطه، ونقاط ضعفه التي يمكنك التفوق عليها. Studies one competitor on the rankevon. platform: its organic footprint, ranking keywords, content themes, backlinks and weak spots, and turns that into pages the user can win. Use for 'analyse competitor.com', 'what does X rank for that I don't', 'why does X beat me', or 'how do I overtake X'."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   author: "Ali Yosef"
   homepage: "https://aliyosef.com/en/seo-skills/competitor-analysis"
 ---

@@ -1,9 +1,9 @@
 ---
 name: backlink-profile
-description: "مراجعة ملف الروابط الخلفية كاملاً: النطاقات المُحيلة، نصوص الروابط، الروابط الضارة أو السبام، ومسودة ملف تبرّؤ (disavow) لمراجعتها قبل رفعها. Reviews a site's whole backlink profile on seo.aliyosef.com (referring domains, anchors, link types and suspicious patterns), sorts doubtful links into keep, watch and disavow candidates with reasons, and drafts a disavow file for the user to review and upload themselves. Use for 'check my backlinks', 'spam links', 'toxic links', 'negative SEO', 'disavow', or 'who links to me'."
+description: "مراجعة ملف الروابط الخلفية كاملاً: النطاقات المُحيلة، نصوص الروابط، الروابط الضارة أو السبام، ومسودة ملف تبرّؤ (disavow) لمراجعتها قبل رفعها. Reviews a site's whole backlink profile on the rankevon. platform (referring domains, anchors, link types and suspicious patterns), sorts doubtful links into keep, watch and disavow candidates with reasons, and drafts a disavow file for the user to review and upload themselves. Use for 'check my backlinks', 'spam links', 'toxic links', 'negative SEO', 'disavow', or 'who links to me'."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   author: "Ali Yosef"
   homepage: "https://aliyosef.com/en/seo-skills/backlink-profile"
 ---

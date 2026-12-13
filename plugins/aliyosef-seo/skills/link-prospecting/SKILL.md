@@ -1,9 +1,9 @@
 ---
 name: link-prospecting
-description: "إيجاد مواقع عربية وإنجليزية قد تضع رابطاً لموقعك، مع طرق التواصل العلنية ومسودات رسائل وجدول متابعة. Finds realistic link prospects for a page, tool or study on seo.aliyosef.com: Arabic and English resource pages, lists, directories, publishers and partners, with public contact paths, personalised outreach drafts and an outreach status table. Use for 'get backlinks', 'link building', 'who would link to this', or 'outreach list'."
+description: "إيجاد مواقع عربية وإنجليزية قد تضع رابطاً لموقعك، مع طرق التواصل العلنية ومسودات رسائل وجدول متابعة. Finds realistic link prospects for a page, tool or study on the rankevon. platform: Arabic and English resource pages, lists, directories, publishers and partners, with public contact paths, personalised outreach drafts and an outreach status table. Use for 'get backlinks', 'link building', 'who would link to this', or 'outreach list'."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   author: "Ali Yosef"
   homepage: "https://aliyosef.com/en/seo-skills/link-prospecting"
 ---

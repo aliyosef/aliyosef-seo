@@ -1,9 +1,9 @@
 ---
 name: seo-report
-description: "كتابة تقرير السيو وحفظه كصفحة HTML واحدة في المشروع، بالعربية من اليمين لليسار أو بالإنجليزية. Writes and saves an SEO report as one self-contained HTML page in the project on seo.aliyosef.com, right-to-left for Arabic, readable on a phone and printable to PDF. Every other aliyosef-seo skill delivers its result through this one. Use when a skill finishes its research, or when the user asks for a report, a summary, a monthly check-in, or names a report template. Free."
+description: "كتابة تقرير السيو وحفظه كصفحة HTML واحدة في المشروع، بالعربية من اليمين لليسار أو بالإنجليزية. Writes and saves an SEO report as one self-contained HTML page in the project on the rankevon. platform, right-to-left for Arabic, readable on a phone and printable to PDF. Every other aliyosef-seo skill delivers its result through this one. Use when a skill finishes its research, or when the user asks for a report, a summary, a monthly check-in, or names a report template. Free."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   author: "Ali Yosef"
   homepage: "https://aliyosef.com/en/seo-skills/seo-report"
 ---
@@ -95,12 +95,12 @@ Build a simple standalone page instead: an `h1` title; a verdict sentence that n
 Whatever the format's starter page shows, these lines carry only the following, filled in:
 
 - Byline under the title:
-  - Arabic: `<p class="byline">أُعدّ هذا التقرير بمهارة <a href="https://aliyosef.com/ar/seo-skills/SKILL" target="_blank" rel="noopener">SKILL_TITLE_AR</a> من حزمة مهارات علي يوسف للسيو، بتاريخ DATE.</p>`
-  - English: `<p class="byline">Prepared with the <a href="https://aliyosef.com/en/seo-skills/SKILL" target="_blank" rel="noopener">SKILL_TITLE</a> skill from the Ali Yosef SEO skills pack, on DATE.</p>`
+  - Arabic: `<p class="byline">أُعدّ هذا التقرير بمهارة <a href="https://aliyosef.com/ar/seo-skills/SKILL" target="_blank" rel="noopener">SKILL_TITLE_AR</a> من حزمة مهارات <bdi dir="ltr">rankevon.</bdi>، بتاريخ DATE.</p>`
+  - English: `<p class="byline">Prepared with the <a href="https://aliyosef.com/en/seo-skills/SKILL" target="_blank" rel="noopener">SKILL_TITLE</a> skill from the rankevon. skills pack, on DATE.</p>`
 - The "How this report was made" section opens with the same link.
 - Footer:
-  - Arabic: `<footer>منصة علي يوسف للسيو · seo.aliyosef.com · البيانات حتى DATE.</footer>`
-  - English: `<footer>Ali Yosef SEO platform · seo.aliyosef.com · Data as of DATE.</footer>`
+  - Arabic: `<footer><bdi dir="ltr">rankevon.</bdi> · seo.aliyosef.com · البيانات حتى DATE.</footer>`
+  - English: `<footer>rankevon. · seo.aliyosef.com · Data as of DATE.</footer>`
 
 `SKILL` is the skill's folder name, such as `seo-audit`. Arabic skill titles: seo-audit «تدقيق السيو», keyword-research «بحث الكلمات المفتاحية», keyword-clustering «تجميع الكلمات المفتاحية», competitive-landscape «خريطة المنافسة», competitor-analysis «تحليل منافس», local-seo «السيو المحلي», link-prospecting «فرص الروابط», ai-prompt-research «أبحاث أسئلة الذكاء الاصطناعي», ai-visibility-audit «تدقيق الظهور في الذكاء الاصطناعي», rank-tracking «تتبع الترتيب», brand-radar «رادار العلامة», backlink-profile «ملف الروابط الخلفية», seo-report «تقرير السيو».
 

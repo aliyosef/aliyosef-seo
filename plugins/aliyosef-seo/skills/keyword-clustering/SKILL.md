@@ -1,9 +1,9 @@
 ---
 name: keyword-clustering
-description: "تجميع الكلمات المفتاحية حسب نية الباحث وربط كل مجموعة بصفحة، مع كشف تنافس صفحاتك على نفس الكلمة. Groups keywords by searcher intent on seo.aliyosef.com and maps each group to an existing or new page, flags pages competing for the same query, and merges Arabic spelling and dialect variants. Use for 'cluster these keywords', 'which page should target what', 'site structure from keywords', or after keyword research."
+description: "تجميع الكلمات المفتاحية حسب نية الباحث وربط كل مجموعة بصفحة، مع كشف تنافس صفحاتك على نفس الكلمة. Groups keywords by searcher intent on the rankevon. platform and maps each group to an existing or new page, flags pages competing for the same query, and merges Arabic spelling and dialect variants. Use for 'cluster these keywords', 'which page should target what', 'site structure from keywords', or after keyword research."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   author: "Ali Yosef"
   homepage: "https://aliyosef.com/en/seo-skills/keyword-clustering"
 ---

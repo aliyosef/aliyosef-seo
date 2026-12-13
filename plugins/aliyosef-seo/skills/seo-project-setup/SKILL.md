@@ -1,9 +1,9 @@
 ---
 name: seo-project-setup
-description: "إعداد ملف المشروع مرة واحدة: النشاط، الهدف، التموضع، المنافسون، الصفحات المهمة، والسوق. One-time interview that fills a project's shared memory on seo.aliyosef.com (business, goal, positioning, writing style, competitors, key pages, target markets) so every other skill starts informed. Use when a project is new, when other skills report missing context, or when the user says 'set up my project'. Free."
+description: "إعداد ملف المشروع مرة واحدة: النشاط، الهدف، التموضع، المنافسون، الصفحات المهمة، والسوق. One-time interview that fills a project's shared memory on the rankevon. platform (business, goal, positioning, writing style, competitors, key pages, target markets) so every other skill starts informed. Use when a project is new, when other skills report missing context, or when the user says 'set up my project'. Free."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   author: "Ali Yosef"
   homepage: "https://aliyosef.com/en/seo-skills/seo-project-setup"
 ---

@@ -1,9 +1,9 @@
 ---
 name: ai-prompt-research
-description: "ماذا يسأل الناس مساعدات الذكاء الاصطناعي عن سوقك، ومن تستشهد به الإجابات بدلاً منك. Researches the questions people ask AI assistants about a market on seo.aliyosef.com, the answers given, and the sites those answers cite, then shows where the brand is missing and which prompts are worth tracking. Research only: it never starts tracking. Use for 'what do people ask ChatGPT about my niche', 'prompt ideas', 'GEO research', or before choosing prompts to track."
+description: "ماذا يسأل الناس مساعدات الذكاء الاصطناعي عن سوقك، ومن تستشهد به الإجابات بدلاً منك. Researches the questions people ask AI assistants about a market on the rankevon. platform, the answers given, and the sites those answers cite, then shows where the brand is missing and which prompts are worth tracking. Research only: it never starts tracking. Use for 'what do people ask ChatGPT about my niche', 'prompt ideas', 'GEO research', or before choosing prompts to track."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   author: "Ali Yosef"
   homepage: "https://aliyosef.com/en/seo-skills/ai-prompt-research"
 ---

@@ -1,5 +1,12 @@
 # Changelog · سجل التغييرات
 
+## 1.2.0 · 13 Dec 2026 · 13 كانون الأول 2026
+
+- New name: the platform is now **rankevon.** (Beyond SEO. Beyond Search.). The README, the skill descriptions, the plugin display name, and the report byline and footer use it.
+- Unchanged on purpose: the repository (`aliyosef/aliyosef-seo`), the plugin and marketplace id (`aliyosef-seo`), the MCP server name and its address (`https://seo.aliyosef.com/mcp`), and the skill links on aliyosef.com. Existing installs keep working without any change.
+
+الاسم الجديد للمنصة <bdi dir="ltr">rankevon.</bdi> (Beyond SEO. Beyond Search.) في الوصف والتقارير والدليل، مع بقاء المعرّفات والروابط الفنية كما هي.
+
 ## 1.1.0 · 12 Dec 2026 · 12 كانون الأول 2026
 
 - Plan allowance instead of a balance: before a paid run, skills read `planAllowance` from `whoami` and say what the plan has left (limit, used, remaining, renewal date). The dollar cost of each run still comes from `costUsd` and the cost ceilings. No skill expects a dollar balance any more.
