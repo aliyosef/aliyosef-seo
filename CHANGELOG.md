@@ -4,8 +4,9 @@
 
 - New name: the platform is now **rankevon.** (Beyond SEO. Beyond Search.). The README, the skill descriptions, the plugin display name, and the report byline and footer use it.
 - Unchanged on purpose: the repository (`aliyosef/aliyosef-seo`), the plugin and marketplace id (`aliyosef-seo`), the MCP server name and its address (`https://seo.aliyosef.com/mcp`), and the skill links on aliyosef.com. Existing installs keep working without any change.
+- competitor-analysis and competitive-landscape now read the platform traffic index: `traffic_domain` (owner-verified figures, or an estimate always shown as a range with its confidence), `traffic_benchmarks` (anonymous sector and country medians, with empty cells handled) and `traffic_accuracy` (median error, quoted only once the test has enough sites). While estimates are switched off or still being calibrated, the skills say so instead of giving a number.
 
-الاسم الجديد للمنصة <bdi dir="ltr">rankevon.</bdi> (Beyond SEO. Beyond Search.) في الوصف والتقارير والدليل، مع بقاء المعرّفات والروابط الفنية كما هي.
+الاسم الجديد للمنصة <bdi dir="ltr">rankevon.</bdi> (Beyond SEO. Beyond Search.) في الوصف والتقارير والدليل، مع بقاء المعرّفات والروابط الفنية كما هي. ومهارتا تحليل المنافس وخريطة المنافسة تقرآن مؤشر الزيارات في المنصة: رقم موثّق أو نطاق تقديري مع درجة الثقة، ومعايير القطاع، ووسيط الخطأ حين يتوفر.
 
 ## 1.1.0 · 12 Dec 2026 · 12 كانون الأول 2026
 

@@ -111,9 +111,24 @@ The project, a topic or category (or the user's domain), any known competitors, 
 - `get_domain_overview`: the organic footprint of the leaders (top three to five first).
 - `get_ranked_keywords`: exact keywords, URLs and positions for direct competitors and key publishers.
 - `get_backlinks_overview`: link strength, when authority seems to explain the wins. Continue without it if it fails.
+- `traffic_domain` (no dollar cost; inputs `projectId`, `domain`): monthly visits for one domain from the platform's traffic index. Up to 60 new domains an hour per organization, so call it only for the domains the report needs and reuse an answer you already have.
+- `traffic_benchmarks` (no dollar cost; `projectId`, optional `month` YYYY-MM, `sector`, `country` ISO2): anonymous medians and quartiles of monthly visits, channel mix, pages per visit and bounce rate per sector and country.
+- `traffic_accuracy` (no dollar cost; `projectId`): how far the estimates have landed from real figures in hold-out tests.
 - `search_local_businesses`, `get_local_serp_results`, `get_google_business_questions`: local markets, where Maps decides who wins.
 
-Typical spend: $0.40 to $1.20. Show the planned calls and ceiling first.
+Typical spend: $0.40 to $1.20. Show the planned calls and ceiling first. The three traffic tools add no dollar cost, but each call still counts toward the plan's limits.
+
+## Traffic figures
+
+Read `traffic_domain` before you quote any visits figure, and follow what it returns:
+
+- **Verified** (`verified` is set): the site's owner chose to share real figures. Give the latest full month and mark it «موثّق» / "verified". Name the month.
+- **Estimate** (`estimate` is set): always write it as a range, never a single number: "likely 12,000 to 30,000 visits a month (medium confidence)", «على الأرجح بين 12,000 و30,000 زيارة شهرياً (ثقة متوسطة)». The range is `visits.p20` to `visits.p80`. Add the confidence, the channel split and what the estimate rests on when they are present, and mark it «تقديري» / "estimated". The middle value `p50` may appear only inside the range sentence, never on its own in a table cell or headline.
+- **No estimate** (`reason` is set, for example while the model is switched off or still being calibrated on real sites): say so plainly, in the reason's own terms, for example «تقديرات الزيارات غير مفعّلة بعد لأن النموذج ما زال قيد المعايرة على مواقع حقيقية». Write "no estimate yet" in the cell. Never fill the gap with a figure of your own, a keyword-based traffic number dressed up as visits, or a guess.
+- **Benchmarks:** `traffic_benchmarks` for the business's sector and lead market gives a typical site to compare against. A cell appears only when enough sites stand behind it. When the cell you need is missing, or the tool says benchmarks are not published yet, write «لا يوجد معيار كافٍ لهذا القطاع في هذا البلد بعد» / "no benchmark for this sector and country yet" and move on. Never borrow another country's or sector's cell without labelling it.
+- **Accuracy:** quote `traffic_accuracy` only when it returns figures. Then call the error figure «وسيط الخطأ» / "median error", never «متوسط» or "average", and give the number of sites tested. When it answers that the test is not ready (`notYet` or a site count still short), make no accuracy claim at all.
+- These tools use stored platform data only. Never pass them, or quote next to them, the user's Search Console or Google Analytics figures. Never name the sources behind the index; call it "platform traffic index", «مؤشر الزيارات في المنصة».
+- Keep this apart from organic footprint: `get_domain_overview` gives an estimate of organic search traffic from rankings, not total visits. Label each figure with where it came from.
 
 ## Workflow
 
@@ -128,7 +143,7 @@ Typical spend: $0.40 to $1.20. Show the planned calls and ceiling first.
    - forums and communities;
    - government and reference sites;
    - global brands with Arabic pages.
-6. **Size the leaders** with `get_domain_overview` (top three to five), then `get_ranked_keywords` for the direct competitors and the publishers that matter.
+6. **Size the leaders** with `get_domain_overview` (top three to five) and `traffic_domain` for the same domains, then `get_ranked_keywords` for the direct competitors and the publishers that matter. Read `traffic_benchmarks` once for the sector and lead market to show what a typical site gets.
 7. **Links** with `get_backlinks_overview` when authority looks decisive.
 8. **Find the patterns:** which page types win (city pages, price lists, comparisons, guides), which formats the results reward, and which intents nobody answers well in Arabic. That last one is often the opening.
 
@@ -138,15 +153,15 @@ Deliver through `seo-report` with `skill: "competitive-landscape"`. Title: "Comp
 
 1. **Verdict**: a single sentence naming the leader, the opening that is easiest to win, and the hardest obstacle.
 2. **The moves**: up to three openings. Facts: the theme's demand, who owns it, and the user's current place. Do this: which page or set of pages to create, plus the next skill to run for it. Why: the pattern behind the wins and why the opening is real.
-3. **Who is winning**: Domain | Type | Organic footprint (est.) | Winning themes | Gap. Label every type.
+3. **Who is winning**: Domain | Type | Monthly visits (range, confidence, verified or estimated) | Organic footprint (est.) | Winning themes | Gap. Label every type. Add the sector benchmark as a reference row when one exists.
 4. **Gaps and openings**: Theme | Demand | Current owner, with the moves as `pick` rows. Add a bar chart when a few themes carry most of the demand.
-5. **How this report was made**: skill link (`https://aliyosef.com/ar/seo-skills/competitive-landscape` or `/en/`), the query set, market, dollars spent, and, if few queries were used, a line saying the findings are directional only.
+5. **How this report was made**: skill link (`https://aliyosef.com/ar/seo-skills/competitive-landscape` or `/en/`), the query set, market, dollars spent, the traffic index state (verified, estimated or not yet available) and the median error if `traffic_accuracy` has one, and, if few queries were used, a line saying the findings are directional only.
 
 ## Do not
 
 - Search competitors and business competitors are different lists. Say which is which.
 - A marketplace or publisher is not a product competitor. Label types clearly.
-- Footprint and traffic figures are estimates. Never present them as measured visits.
+- Footprint and traffic figures are estimates unless `traffic_domain` marks them verified. Never present an estimate as measured visits or as a single number.
 - In local markets, keep organic winners and Maps winners apart.
 
 Docs: https://aliyosef.com/ar/seo-skills/competitive-landscape · https://aliyosef.com/en/seo-skills/competitive-landscape

@@ -107,17 +107,32 @@ The project, the competitor's domain, the user's domain when a comparison is wan
 - `get_domain_overview`: baseline footprint for the competitor, and for the user's domain when comparing.
 - `get_ranked_keywords`: the competitor's keyword rows. Narrow them with `maxRank`, `minSearchVolume`, `excludeBrandTerms` and `resultTypes`.
 - `get_backlinks_overview`: their link profile. Continue without it if unavailable.
+- `traffic_domain` (no dollar cost; inputs `projectId`, `domain`): monthly visits for one domain from the platform's traffic index. Up to 60 new domains an hour per organization, so call it only for the domains the report needs and reuse an answer you already have.
+- `traffic_benchmarks` (no dollar cost; `projectId`, optional `month` YYYY-MM, `sector`, `country` ISO2): anonymous medians and quartiles of monthly visits, channel mix, pages per visit and bounce rate per sector and country.
+- `traffic_accuracy` (no dollar cost; `projectId`): how far the estimates have landed from real figures in hold-out tests.
 - `find_serp_competitors`: confirm the named rival really competes across the target keywords.
 - `get_serp_results`: head-to-head first pages for the important shared terms.
 - `research_keywords`: expand a gap theme when needed.
 - There is no tool that opens a competitor's page or lists all of its URLs. Their ranking URLs from `get_ranked_keywords` show what they publish **that ranks**, and `get_serp_results` shows each page's title, snippet and result type. That is the evidence for page-level claims. Anything beyond it needs the user to open the page, or goes under Not established.
 - Local tools (`search_local_businesses`, `get_local_serp_results`, `get_google_business_questions`) when Maps visibility is part of the fight.
 
-Typical spend: $0.30 to $0.90. Show the plan first.
+Typical spend: $0.30 to $0.90. Show the plan first. The three traffic tools add no dollar cost, but each call still counts toward the plan's limits.
+
+## Traffic figures
+
+Read `traffic_domain` before you quote any visits figure, and follow what it returns:
+
+- **Verified** (`verified` is set): the site's owner chose to share real figures. Give the latest full month and mark it «موثّق» / "verified". Name the month.
+- **Estimate** (`estimate` is set): always write it as a range, never a single number: "likely 12,000 to 30,000 visits a month (medium confidence)", «على الأرجح بين 12,000 و30,000 زيارة شهرياً (ثقة متوسطة)». The range is `visits.p20` to `visits.p80`. Add the confidence, the channel split and what the estimate rests on when they are present, and mark it «تقديري» / "estimated". The middle value `p50` may appear only inside the range sentence, never on its own in a table cell or headline.
+- **No estimate** (`reason` is set, for example while the model is switched off or still being calibrated on real sites): say so plainly, in the reason's own terms, for example «تقديرات الزيارات غير مفعّلة بعد لأن النموذج ما زال قيد المعايرة على مواقع حقيقية». Write "no estimate yet" in the cell. Never fill the gap with a figure of your own, a keyword-based traffic number dressed up as visits, or a guess.
+- **Benchmarks:** `traffic_benchmarks` for the business's sector and lead market gives a typical site to compare against. A cell appears only when enough sites stand behind it. When the cell you need is missing, or the tool says benchmarks are not published yet, write «لا يوجد معيار كافٍ لهذا القطاع في هذا البلد بعد» / "no benchmark for this sector and country yet" and move on. Never borrow another country's or sector's cell without labelling it.
+- **Accuracy:** quote `traffic_accuracy` only when it returns figures. Then call the error figure «وسيط الخطأ» / "median error", never «متوسط» or "average", and give the number of sites tested. When it answers that the test is not ready (`notYet` or a site count still short), make no accuracy claim at all.
+- These tools use stored platform data only. Never pass them, or quote next to them, the user's Search Console or Google Analytics figures. Never name the sources behind the index; call it "platform traffic index", «مؤشر الزيارات في المنصة».
+- Keep this apart from organic footprint: `get_domain_overview` gives an estimate of organic search traffic from rankings, not total visits. Label each figure with where it came from.
 
 ## Workflow
 
-1. `get_domain_overview` for the competitor, and for the user's domain when comparing.
+1. `get_domain_overview` for the competitor, and for the user's domain when comparing. Then `traffic_domain` for the same domains, and `traffic_benchmarks` once for the sector and market.
 2. `get_ranked_keywords` for the competitor with filters that keep rows relevant to the business.
 3. For a comparison, `get_ranked_keywords` for the user's domain too, or a lighter `get_serp_results` batch on the shared terms.
 4. Use `find_serp_competitors` when the user named the rival but its overlap in search is unclear.
@@ -133,10 +148,10 @@ Deliver through `seo-report` with `skill: "competitor-analysis"`. Title: "Compet
 
 1. **Verdict**: the key takeaway: the thing that works for this rival, its beatable weak spot, and the figure that shows it.
 2. **The moves**: up to three openings, most winnable first. Facts: monthly demand for the theme, where they rank, and where the user ranks (or "no page yet"). Do this: which page to create or strengthen, and a better angle on the same need. Why: the evidence of the weakness, each bullet marked "seen on the page" or "inferred from keyword data".
-3. **Snapshot**: Domain | Est. organic traffic | Keywords | Referring domains, with the user's row when comparing, plus a line explaining the gap.
+3. **Snapshot**: Domain | Monthly visits (range, confidence, verified or estimated) | Est. organic traffic | Keywords | Referring domains, with the user's row when comparing, the sector benchmark row when one exists, and a line explaining the gap.
 4. **Keyword themes**: Theme | Sample keywords | Monthly searches (est.) | Are you there?, with the moves as `pick` rows.
 5. **What they do well**: Pattern | Evidence | What it means for you (match, outdo, or skip).
-6. **How this report was made**: skill link (`https://aliyosef.com/ar/seo-skills/competitor-analysis` or `/en/`), tools, dollars spent, and what you checked yourself.
+6. **How this report was made**: skill link (`https://aliyosef.com/ar/seo-skills/competitor-analysis` or `/en/`), tools, dollars spent, what you checked yourself, the traffic index state (verified, estimated or not yet available) and the median error if `traffic_accuracy` has one.
 
 ## Do not
 
